@@ -2,3 +2,4 @@ LocalServiceMonitor.Core/obj
 LocalServiceMonitor.Worker/obj
 LocalServiceMonitor.Core/bin/Debug/net9.0
 LocalServiceMonitor.Worker/bin/Debug/net9.0
+.idea/.idea.LocalServiceMonitor/.idea
